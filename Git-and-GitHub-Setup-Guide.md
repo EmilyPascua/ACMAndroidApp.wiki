@@ -80,12 +80,21 @@ Once completed, you are done! You can add anything into new local repository the
 ### Common commands for Git:
 
 git status
+
 git init
+
 git checkout <branch>
+
 git checkout -b <new branch name>
+
 git add <file name with extension>
+
 git add .
+
 git commit -m “any comment you wish”
+
 git push
+
 git push origin <branch name>
+
 git push -u origin <branch name>
