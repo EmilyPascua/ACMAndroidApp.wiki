@@ -71,8 +71,21 @@ Note: Don’t create a new folder if you wish to use an existing project.
 
 Open GitBash and “cd” into that folder and use the following commands circled below. 
 
-Note: The folder name will vary, so be sure to change it accordingly.
-
 [[/img/git-guide/local_repo_steps.png]]
 
+Note: The folder name will vary, so be sure to change it accordingly.
+
 Once completed, you are done! You can add anything into new local repository then use commands to push it to your on-line repository.
+
+### Common commands for Git:
+
+git status
+git init
+git checkout <branch>
+git checkout -b <new branch name>
+git add <file name with extension>
+git add .
+git commit -m “any comment you wish”
+git push
+git push origin <branch name>
+git push -u origin <branch name>
