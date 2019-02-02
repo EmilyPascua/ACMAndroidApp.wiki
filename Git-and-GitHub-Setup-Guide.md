@@ -53,7 +53,15 @@ Note: The path may differ on you computer. Please make sure to change it accordi
 
 Once this is done, your default text editor will be set to your liking.
 
-### Step 2: Creating a GitHub Account
+### Step 2: Configure Git/GitBash
+
+Now that Git is installed, we need to configure it. Thankfully, the only thing we need to configure is the email address and the username. This is a simple step, but make sure that the email address and username are exactly the same as your GitHub account.
+
+git config --global user.email "you@example.com"
+
+git config --global user.name "Your Name"
+
+### Step 3: Creating a GitHub Account
 
 The next step is to create a GitHub account. Use the following link to create a GitHub account if you don’t have one already: https://github.com/
 
