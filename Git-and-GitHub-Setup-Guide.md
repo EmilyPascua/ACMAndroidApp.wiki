@@ -28,12 +28,29 @@ In the next window, selecting the OpenSSL library is sufficient for the scope of
 
 [[/img/git-guide/open_ssl.png]]
 
+The following window prompts for the configuration of the line ending conversions. You should select the recommended option. Since we are focusing on Windows, the first option is the best option. Click Next to continue.
+
 [[/img/git-guide/windows_line_ending.png]]
+
+For the terminal emulator, it is best to go with the default terminal. Click Next to continue.
 
 [[/img/git-guide/default_terminal.png]]
 
+In the extra options window, make sure to select the options as in in the figure below, then click install to continue the installation and finalizing the configuration.
+
 [[/img/git-guide/extra_options.png]]
+
+Once the installation is complete, click on finish and you’re done!
 
 [[/img/git-guide/finish.png]]
 
+Now, as I said earlier, I’m going to show you how to use Sublime Text 3 as your default editor with GitBash. If you haven’t already installed Sublime, use the following the link to download the executable: https://www.sublimetext.com/3. Then, install as needed.
 
+Open GitBash. Once opened, use the following command to set your text editor:
+
+git config --global core.editor "'C:/Program Files (x86)/sublime text 3/subl.exe' -w”
+Note: The path may differ on you computer. Please make sure to change it accordingly. Also, this link offers other steps for specific editors: https://help.github.com/articles/associating-text-editors-with-git/
+
+Once this is done, your default text editor will be set to your liking.
+
+### Step 2: Creating a GitHub Account
