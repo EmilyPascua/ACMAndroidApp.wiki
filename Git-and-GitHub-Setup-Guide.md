@@ -61,4 +61,18 @@ Let's go over the repository creation.
 
 On your GitHub homepage, when logged in, you will find a plus symbol with an arrow pointing down near the top right. Click on it and then navigate through the menu and select “New Repository”. You will then be prompted with the page below.
 
-[[/img/git-guide/finish.png]]
+[[/img/git-guide/create_repository.png]]
+
+For the purposes of the guide we will call the repository “Test”, but this is not a name that should be used. Be sure to have name of the repository match the name of the folder where your local repository is contained. If you wish to use an existing project as the repository, then name the GitHub repository with same name.
+
+Once the repository is created on GitHub, we then want to create a local repository. If you haven’t already created the folder, create a folder with a name that matches the name of the GitHub repository you created. 
+
+Note: Don’t create a new folder if you wish to use an existing project.
+
+Open GitBash and “cd” into that folder and use the following commands circled below. 
+
+Note: The folder name will vary, so be sure to change it accordingly.
+
+[[/img/git-guide/local_repo_steps.png]]
+
+Once completed, you are done! You can add anything into new local repository then use commands to push it to your on-line repository.
