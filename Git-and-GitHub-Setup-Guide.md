@@ -12,3 +12,28 @@ Once the download is completed, launch the “Git-2.20.2-64-bit.exe” executabl
 
 [[/img/git-guide/license.png]]
 
+You will then be prompted with a window where you can configure the installer so that it installs the components you need. Make sure your list matches the figure below. Then click Next.
+
+[[/img/git-guide/git_bash_only.png]]
+
+Note: Git Bash is recommended for non-Linux users as it offers a simple interface that bridges your local repository with your GitHub repository.
+
+The following window asks to select the text editor you will like to associate with Git. Install with the default editor.
+
+[[/img/git-guide/text_editor_select.png]]
+
+Note: I’ll go over how to use Sublime Text 3 as the text editor at the end of the installation. 
+
+In the next window, selecting the OpenSSL library is sufficient for the scope of this project. Click Next to continue the installation.
+
+[[/img/git-guide/open_ssl.png]]
+
+[[/img/git-guide/windows_line_ending.png]]
+
+[[/img/git-guide/default_terminal.png]]
+
+[[/img/git-guide/extra_options.png]]
+
+[[/img/git-guide/finish.png]]
+
+
