@@ -5,3 +5,7 @@ Hey everyone! The wiki will be here to assist those who are having trouble with 
 [Git and GitHub Setup Guide](#)
 
 [Firebase Setup Guide](#)
+
+### Resources
+
+[Q & A](#)
