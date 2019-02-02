@@ -54,3 +54,11 @@ Note: The path may differ on you computer. Please make sure to change it accordi
 Once this is done, your default text editor will be set to your liking.
 
 ### Step 2: Creating a GitHub Account
+
+The next step is to create a GitHub account. Use the following link to create a GitHub account if you don’t have one already: https://github.com/
+
+Let's go over the repository creation.
+
+On your GitHub homepage, when logged in, you will find a plus symbol with an arrow pointing down near the top right. Click on it and then navigate through the menu and select “New Repository”. You will then be prompted with the page below.
+
+[[/img/git-guide/finish.png]]
