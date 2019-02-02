@@ -10,3 +10,5 @@ Git should start automatically downloading after clicking the link.
 
 Once the download is completed, launch the “Git-2.20.2-64-bit.exe” executable. You will be prompted with the window bellow. Click Next to continue and agree to the terms.
 
+[[/img/git-guide/license.png]]
+
