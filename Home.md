@@ -10,4 +10,4 @@ Hey everyone! The wiki will be here to assist those who are having trouble with 
 
 ### Resources
 
-[Q & A](#)
+[Q & A](https://github.com/EmilyPascua/ACMAndroidApp/wiki/Q-&-A)
