@@ -6,7 +6,7 @@ Hey everyone! The wiki will be here to assist those who are having trouble with 
 
 [Git and GitHub Setup Guide](https://github.com/EmilyPascua/ACMAndroidApp/wiki/Git-and-GitHub-Setup-Guide)
 
-[Firebase Setup Guide](#)
+[Firebase Setup Guide](https://github.com/EmilyPascua/ACMAndroidApp/wiki/Firebase-Setup-Guide)
 
 ### Resources
 
