@@ -75,11 +75,11 @@ Open GitBash and “cd” into that folder and use the following commands circle
 
 Note: The folder name will vary, so be sure to change it accordingly.
 
-Once completed, you are done! You can add anything into new local repository then use commands to push it to your on-line repository.
+Once completed, you are done!
 
 ### Step 3: Configure Git/GitBash
 
-Now that Git is installed and your account is setup, we need to configure it. Thankfully, all we need to configure is the email address and username. This is a simple step, but easy to ignore. To avoid any headaches, make sure to configure the email address and username. They must be exactly the same as in your GitHub account.
+Now that Git is installed and your GitHub account is setup, we need to configure Git with your GitHub account. Thankfully, all we need to do is configure the email address and username. This is a simple step, but easy to ignore. To avoid any headaches, make sure to configure the email address and username. They must be exactly the same as in your GitHub account.
 
 Open GitBash (or your terminal of preference) and use these commands:
 
