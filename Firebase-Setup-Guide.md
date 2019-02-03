@@ -1,6 +1,6 @@
 This guide should facilitate the setup of Firebase, which can be somewhat confusing the first time around.
 
-We will be using Firebase to incorporate a database with our appication
+We will be using Firebase to incorporate a database with our application
 
 ### Step 1: Creating A Firebase Account
 
@@ -38,13 +38,13 @@ To get the SHA-1 certificate signature, copy and paste the following command ont
 
 Note: You need to have Java JDK installed on your computer in order to have this tool.
 
-Windows Users:
-keytool -exportcert -list -v \
--alias androiddebugkey -keystore %USERPROFILE%\.android\debug.keystore
+**Windows Users:**
+**keytool -exportcert -list -v \**
+**-alias androiddebugkey -keystore %USERPROFILE%\.android\debug.keystore**
 
-Linux Users:
-keytool -exportcert -list -v \
--alias androiddebugkey -keystore ~/.android/debug.keystore
+**Linux Users:**
+**keytool -exportcert -list -v \**
+**-alias androiddebugkey -keystore ~/.android/debug.keystore**
 
 Look for the SHA-1 certificate signature and copy it to the the form. Once, everything is filled, click “Register app”.
 
