@@ -85,7 +85,11 @@ Open GitBash (or your terminal of preference) and use these commands:
 
 git config --global user.email "you@example.com"
 
+[[/img/git-guide/email_config.png]]
+
 git config --global user.name "Your Name"
+
+[[/img/git-guide/name_config.png]]
 
 Note: The strings on each command are to be adjusted.
 
