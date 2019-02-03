@@ -1,3 +1,5 @@
+This guide should facilitate the setup of Firebase, which can be somewhat confusing the first time around.
+
 We will be using Firebase to incorporate a database with our appication
 
 ### Step 1: Creating A Firebase Account
