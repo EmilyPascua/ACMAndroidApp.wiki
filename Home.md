@@ -8,6 +8,8 @@ Hey everyone! The wiki will be here to assist those who are having trouble with 
 
 [Firebase Setup Guide](https://github.com/EmilyPascua/ACMAndroidApp/wiki/Firebase-Setup-Guide)
 
+[Project Overview](https://drive.google.com/open?id=1Y0nF42LxobVG4OKUoYZQMVcacCKyqg6nBJoaBsbhkgQ)
+
 ### Resources
 
 [Q & A](https://github.com/EmilyPascua/ACMAndroidApp/wiki/Q-&-A)
