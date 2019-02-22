@@ -93,11 +93,13 @@ git config --global user.name "Your Name"
 
 Note: The strings on each command are to be adjusted.
 
+
 ### Common commands for Git:
 
 Note: Do not remove the ““ in these commands. Anything within <> are to be replaced with literal names/addresses
 
-Git configuration commands:
+
+### Git configuration commands:
 
 git config --global user.email “yourgithubemail” : sets the email for linking your GitHub
 
@@ -105,7 +107,8 @@ git config --global user.name “yourgithubusername” : sets the username for l
 
 git config --list : displays the configuration of your Git
 
-Commands for initialization:
+
+### Commands for initialization:
 
 git init : initializes the current directory (folder) to a local Git repository
 
@@ -119,7 +122,8 @@ git remote add origin <githubrepositoryhttpurl> : links your online repo (GitHub
 
 git push -u origin <branchname> : pushes and creates an upstream to the GitHub repository
 
-Commands that can be used after initialization:
+
+### Commands that can be used after initialization:
 
 git pull : pulls the master branch from GitHub. Note: Will overwrite your local repository changes
 
