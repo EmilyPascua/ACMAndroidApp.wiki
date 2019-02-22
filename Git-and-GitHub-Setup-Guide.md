@@ -95,22 +95,32 @@ Note: The strings on each command are to be adjusted.
 
 ### Common commands for Git:
 
-git status
+Note: Do not remove the ““ in these commands. Anything within <> are to be replaced with literal names/addresses
 
-git init
+Git configuration commands:
+git config --global user.email “yourgithubemail” : sets the email for linking your GitHub
+git config --global user.name “yourgithubusername” : sets the username for linking your GitHub
+git config --list : displays the configuration of your Git
 
-git checkout <branch>
+Commands for initialization:
+git init : initializes the current directory (folder) to a local Git repository
+git add <filename> : stages the file name specified for adding
+git add -A: stages all changes made to the local repository (use this command above all else)
+git commit -m “commitmessage” : commits all changes staged for adding
+git remote add origin <githubrepositoryhttpurl> : links your online repo (GitHub) to the local repo
+git push -u origin <branchname> : pushes and creates an upstream to the GitHub repository
 
-git checkout -b <new branch name>
-
-git add <file name with extension>
-
-git add .
-
-git commit -m “any comment you wish”
-
-git push
-
-git push origin <branch name>
-
-git push -u origin <branch name>
+Commands that can be used after initialization:
+git pull : pulls the master branch from GitHub. Note: Will overwrite your local repository changes
+git pull <branchname> : pulls from a specific branch
+git status : displays all changes made
+git add <filename> : stages the file name specified for adding
+git add –A : stages all changes made to the local repository (use this command above all else)
+git commit -m “commitmessage” : commits all changes staged for adding
+git branch <branchname> : creates a new branch with name specified
+git checkout <branchname> : switches the current branch to the branch specified
+git checkout -b <branchname> : creates and switches the current branch to newly created branch
+git branch -d <branchname> : deletes branch specified
+git branch --list : displays all branches in the local repository
+git push : pushes local repository to the master branch
+git push origin <branchname> : pushes local repository to a specific branch
